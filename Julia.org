@@ -1,0 +1,47 @@
+* Overview
+  The support for [[http://julialang.org][julia]] language is in a preliminary stage, but things such as
+  font-lock, indentation,  sending code to sub-process, interactive
+  documentation and imenu have been already implemented.
+
+* Installation
+
+  Download ESS and checkout =julia= branch:
+
+  #+BEGIN_EXAMPLE
+    git clone git://github.com/emacs-ess/ESS.git
+    cd ESS
+    git checkout julia
+  #+END_EXAMPLE
+
+  Optionally compile:
+
+
+  #+BEGIN_EXAMPLE
+  make all
+  #+END_EXAMPLE
+  
+  Load =ess-site.el= in your =.emacs= and set =ess-julia-program-name= to point to
+  =julia-release-basic= executable:
+
+  #+BEGIN_EXAMPLE
+  (load "path/to/ESS/git/lisp/ess-site")
+  (setq inferior-julia-program-name "~/path/to/julia/julia-release-basic"
+  #+END_EXAMPLE
+ 
+
+* Usage
+
+  To start julia type =M-x julia RET=
+#  or just press =C-c C-z= from the julia script
+# to auto-start the process.
+
+  To send chunks of code from your script use =C-c C-c=, =C-c C-r=, =C-c C-n= etc. See
+  [[http://ess.r-project.org/Manual/ess.html#Evaluating-code][evaluating code]] section in ESS manual.
+
+  To access documentation use =C-c C-v=. See [[http://ess.r-project.org/Manual/ess.html#Help][Help]] section in ESS documentation.
+
+  ESS [[http://ess.r-project.org/refcard.pdf][ref-card]] might be also useful, though it covers a lot of functionality for
+  R and S which is not yet implemented in julia-mode..
+
+  
+  
