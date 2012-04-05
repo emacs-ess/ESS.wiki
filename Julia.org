@@ -1,5 +1,5 @@
 * Overview
-  The support for [[http://julialang.org ][julia]] language is in a preliminary stage, but things such as
+  The support for [[http://julialang.org][julia]] language is in a preliminary stage, but things such as
   font-lock, indentation,  sending code to sub-process, interactive
   documentation and imenu have been already implemented.
 
