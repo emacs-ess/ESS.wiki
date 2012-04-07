@@ -38,7 +38,7 @@
   To send chunks of code from your script use =C-c C-c=, =C-c C-r=, =C-c C-n= etc. See
   [[http://ess.r-project.org/Manual/ess.html#Evaluating-code][evaluating code]] section in ESS manual.
 
-  To access documentation use =C-c C-v=. See [[http://ess.r-project.org/Manual/ess.html#Help][Help]] section in ESS documentation.
+  To access documentation use =C-c C-v= (you need curl to be installed for this to work). See [[http://ess.r-project.org/Manual/ess.html#Help][Help]] section in ESS documentation.
 
   ESS [[http://ess.r-project.org/refcard.pdf][ref-card]] might be also useful, though it covers a lot of functionality for
   R and S which is not yet implemented in julia-mode..
