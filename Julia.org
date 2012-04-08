@@ -25,7 +25,7 @@
   #+BEGIN_EXAMPLE
   make all
   #+END_EXAMPLE
-  
+
   Load =ess-site.el= in your =.emacs= and set =ess-julia-program-name= to point to
   =julia-release-basic= executable:
 
@@ -33,21 +33,60 @@
   (load "path/to/ESS/git/lisp/ess-site")
   (setq inferior-julia-program-name "~/path/to/julia/julia-release-basic"
   #+END_EXAMPLE
- 
+
 
 * Usage
 
-  To start julia type =M-x julia RET=
+** Start
+  To start julia type =M-x julia RET=.
+
+  To switch form script to associated process use =C-c C-z= (auto-start is not yet
+  implemented).
+
 #  or just press =C-c C-z= from the julia script
 # to auto-start the process.
-
+** Evaluation
   To send chunks of code from your script use =C-c C-c=, =C-c C-r=, =C-c C-n= etc. See
   [[http://ess.r-project.org/Manual/ess.html#Evaluating-code][evaluating code]] section in ESS manual.
 
-  To access documentation use =C-c C-v= (you need to have curl installed). See [[http://ess.r-project.org/Manual/ess.html#Help][Help]] section in ESS documentation.
+  *Note:* Due to the bug in julia's multiline evaluation,  you cannot accumulate
+  lines (i.e. send chunks line by line), use only bulk actions, such as sending
+  paragraphs or regions.
 
-  ESS [[http://ess.r-project.org/refcard.pdf][ref-card]] might be also useful, though it covers a lot of functionality for
-  R and S which is not yet implemented in julia-mode..
+** Help
+   To access documentation use =C-c C-v= (you need to have curl installed). See [[http://ess.r-project.org/Manual/ess.html#Help][Help]] section in ESS documentation.
 
-  
-  
+   [[img/help.png]]
+
+** Error navigation
+   Julia already implements a subset of ess-tracebug functionality
+   [[img/errors.png]]
+
+   Use usual emacs commands for error navigation =C-x `= and =M-g n=, =M-g p=
+
+** Imenu
+
+   You can use imenu directly, but better use with some completion mechanism such as [[http://emacswiki.org/emacs/Anything][Anything]].
+
+   [[img/imenu.png]]
+
+** Completion
+
+   File and tags (emacs 24) completion is available by default with =M-TAB=. You
+   can use auto-complete package and activate it with
+   #+BEGIN_EXAMPLE
+   (setq ess-use-auto-complete t)
+   #+END_EXAMPLE
+
+   [[img/ac.png]]
+
+   By default file completion and all words in the same mode buffers are active.
+
+   See also this [[http://www.emacswiki.org/emacs/ESSAuto-complete][page]].
+
+** See also
+   ESS [[http://ess.r-project.org/refcard.pdf][ref-card]] might be also useful, though it covers a lot of functionality for
+   R and S which is not yet implemented in julia-mode..
+
+
+
