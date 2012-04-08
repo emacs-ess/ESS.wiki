@@ -1,6 +1,6 @@
 * Overview
-  The support for [[http://julialang.org][julia]] language is in a preliminary stage, but things such as
-  font-lock, indentation,  sending code to sub-process, interactive
+  The support for [[http://julialang.org][julia]] language is in a preliminary stage, but many things such
+  as font-lock, indentation,  sending code to sub-process, interactive
   documentation and imenu have been already implemented.
 
 * Installation
@@ -49,7 +49,7 @@
   To send chunks of code from your script use =C-c C-c=, =C-c C-r=, =C-c C-n= etc. See
   [[http://ess.r-project.org/Manual/ess.html#Evaluating-code][evaluating code]] section in ESS manual.
 
-  *Note:* Due to the bug in julia's multiline evaluation,  you cannot accumulate
+  *Note:* Due to a bug in julia's multiline evaluation,  you cannot accumulate
   lines (i.e. send chunks line by line), use only bulk actions, such as sending
   paragraphs or regions.
 
@@ -59,14 +59,15 @@
    [[img/help.png]]
 
 ** Error navigation
-   Julia already implements a subset of ess-tracebug functionality
+   ESS-julia already implements a subset of ess-tracebug functionality.
+
    [[img/errors.png]]
 
    Use usual emacs commands for error navigation =C-x `= and =M-g n=, =M-g p=
 
 ** Imenu
 
-   You can use imenu directly, but better use with some completion mechanism such as [[http://emacswiki.org/emacs/Anything][Anything]].
+   You can use imenu directly, but better with some sort of completion mechanism such as [[http://emacswiki.org/emacs/Anything][Anything]].
 
    [[img/imenu.png]]
 
