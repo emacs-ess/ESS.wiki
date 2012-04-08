@@ -31,7 +31,7 @@
 
   #+BEGIN_EXAMPLE
   (load "path/to/ESS/git/lisp/ess-site")
-  (setq inferior-julia-program-name "~/path/to/julia/julia-release-basic"
+  (setq inferior-julia-program-name "/path/to/julia/julia-release-basic")
   #+END_EXAMPLE
 
 
