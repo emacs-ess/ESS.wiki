@@ -73,7 +73,7 @@
 
 ** Completion
 
-   File and tags (emacs 24) completion is available by default with =M-TAB= (aka M-C-i). You
+   File and tags (emacs 24) completion is available by default with =M-TAB= (aka =M-C-i=). You
    can also use [auto-complete](http://cx4a.org/software/auto-complete/) package and activate it with
    #+BEGIN_EXAMPLE
    (setq ess-use-auto-complete t)
