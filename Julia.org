@@ -5,12 +5,10 @@
 
 * Installation
 
-  Download ESS and checkout =julia= branch:
+  Download ESS from git:
 
   #+BEGIN_EXAMPLE
     git clone git://github.com/emacs-ess/ESS.git
-    cd ESS
-    git checkout -b julia origin/julia
   #+END_EXAMPLE
 
   To update:
