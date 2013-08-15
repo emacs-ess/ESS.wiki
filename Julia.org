@@ -84,7 +84,6 @@
    completion. Completions is available for all accessible objects including
    modules and composite objects fields.
 
-   [[img/ac.png]]
    [[img/ac2.png]]
 
    See also this [[http://www.emacswiki.org/emacs/ESSAuto-complete][page]].
