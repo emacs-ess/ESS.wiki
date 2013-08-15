@@ -69,8 +69,8 @@
 
 ** Imenu
 
-   You can use imenu directly, but better with some sort of completion mechanism
-   such as [[https://github.com/vitoshka/imenu-anywhere][imenu-anywhere]].
+   You can use imenu directly, but better with some sort of ido or helm
+   completion mechanism such as [[https://github.com/vitoshka/imenu-anywhere][imenu-anywhere]].
 
    [[img/imenu.png]]
 
