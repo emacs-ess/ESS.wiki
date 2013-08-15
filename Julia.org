@@ -1,7 +1,7 @@
 * Overview
-  ESS support for [[http://julialang.org][julia]] language is in a preliminary stage, but many things such
-  as font-lock, indentation,  sending code to sub-process, interactive
-  documentation and imenu have already been implemented.
+  ESS support for [[http://julialang.org][julia]] language includes font-lock, indentation,  sending code
+  to sub-process, interactive documentation and imenu have already been
+  implemented.
 
 * Installation
 
@@ -18,7 +18,6 @@
 
 
   Optionally compile:
-
 
   #+BEGIN_EXAMPLE
   make all
@@ -38,21 +37,21 @@
 ** Start
   To start julia type =M-x julia RET=.
 
-  To switch form script to associated process use =C-c C-z= (auto-start is not yet
-  implemented).
+  To autostart or switch form script to julia process buffer use =C-c C-z=. To
+  switch from process to the most recent script buffer also use =C-c C-z=.
 
-#  or just press =C-c C-z= from the julia script
-# to auto-start the process.
+  To associate a buffer with a different julia process press =C-c C-s=.
+
 ** Evaluation
-  To send chunks of code from your script use =C-c C-c=, =C-c C-r=, =C-c C-n= etc. See
-  [[http://ess.r-project.org/Manual/ess.html#Evaluating-code][evaluating code]] section in ESS manual.
-
-  *Note:* Due to a bug in julia's multiline evaluation,  you cannot accumulate
-  lines (i.e. send chunks line by line), use only bulk actions, such as sending
-  paragraphs or regions.
+  To send chunks of code from your script use =C-c C-c=, =C-M-x=, =C-RET= etc. See
+  [[http://ess.r-project.org/Manual/ess.html#Evaluating-code][evaluating code]] section in ESS manual. (tip: See the documentation string of these
+  commands with for example =C-h k C-c C-c=)
 
 ** Help
-   To access documentation use =C-c C-v= (you need to have curl installed). See [[http://ess.r-project.org/Manual/ess.html#Help][Help]] section in ESS documentation.
+   To access documentation use =C-c C-d C-d= (you need to have curl installed). To
+   access apropos: =C-c C-d C-a=. To search julia website: =C-c C-d C-w=. To see all
+   help commands define on ess-doc-map: =C-c C-d C-h=. See [[http://ess.r-project.org/Manual/ess.html#Help][Help]] section in ESS
+   documentation.
 
    [[img/help.png]]
 
@@ -63,30 +62,47 @@
 
    Use usual emacs commands for error navigation =C-x `= and =M-g n=, =M-g p=
 
+   [[img/file_location.png]]
+   Julia nicely reports the location of its own source files. In order to make
+   ESS to understand these links, add the julia's source folders to =ess-tracebug-search-path=:
+
+   #+BEGIN_EXAMPLE
+   (add-to-list 'ess-tracebug-search-path "/path/to/julia/base/")
+   #+END_EXAMPLE
+
 ** Imenu
 
-   You can use imenu directly, but better with some sort of completion mechanism such as [[http://emacswiki.org/emacs/Anything][Anything]].
+   You can use imenu directly, but better with some sort of completion mechanism
+   such as [[https://github.com/vitoshka/imenu-anywhere][imenu-anywhere]].
 
    [[img/imenu.png]]
 
 ** Completion
 
-   File and tags (emacs 24) completion is available by default with =M-TAB= (aka =M-C-i=). You
-   can also use [[http://cx4a.org/software/auto-complete/][auto-complete]] package and activate it in ESS
-   with:
-   #+BEGIN_EXAMPLE
-   (setq ess-use-auto-complete t)
-   #+END_EXAMPLE
+   Completion is available with =C-M-i=. In process buffer =TAB= can also be
+   used. By default, in script buffers, =TAB= only indents. If you want =TAB= to
+   also complete, customize =ess-tab-complete-in-script=.
+
+   From ESS13.09, julia mode supports comprehensive tab and [[https://github.com/auto-complete/auto-complete][AC]]
+   completion. Completions is available for all accessible objects including
+   modules and composite objects fields.
 
    [[img/ac.png]]
-
-   By default file completion and all words in the same mode buffers are active.
+   [[img/ac2.png]]
 
    See also this [[http://www.emacswiki.org/emacs/ESSAuto-complete][page]].
 
+** eldoc
+
+   Eldoc is emacs way to non intrusively display information on current
+   object. ESS-julia recognizes current function and displays all the arguments
+   for currently defined methods:
+
+   [[img/eldoc.png]]
+   
 ** See also
-   ESS [[http://ess.r-project.org/refcard.pdf][ref-card]] might be also useful, though it covers a lot of functionality for
-   R and S which is not yet implemented in julia-mode..
+   ESS [[http://ess.r-project.org/refcard.pdf][ref-card]] might be also useful, though it covers quite some functionality
+   for R and S which is not yet implemented for julia-mode as yet.
 
 
 
