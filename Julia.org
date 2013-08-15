@@ -23,8 +23,7 @@
   make all
   #+END_EXAMPLE
 
-  Load =ess-site.el= in your =.emacs= and set =ess-julia-program-name= to point to
-  =julia-release-basic= executable:
+  Load =ess-site.el= in your =.emacs= and, unless your =julia-release-basic= is already in exec path, set =ess-julia-program-name= to point to  =julia-release-basic= executable:
 
   #+BEGIN_EXAMPLE
   (load "path/to/ESS/git/lisp/ess-site")
