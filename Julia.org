@@ -90,9 +90,9 @@
 
 ** Eldoc
 
-   Eldoc is emacs way to non intrusively display information on current
-   object. ESS-julia recognizes current function and displays all the arguments
-   for currently defined methods:
+   Eldoc is emacs way to non-intrusively display information on object under
+   cursor. ESS-julia recognizes function at point and displays all the arguments
+   for all defined methods for this function:
 
    [[img/eldoc.png]]
    
