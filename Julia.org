@@ -40,14 +40,19 @@
   associate a buffer with a different julia process press =C-c C-s=.
 
 ** Evaluation
-  To send chunks of code from your script use =C-c C-c=, =C-M-x=, =C-RET= etc. See
-  [[http://ess.r-project.org/Manual/ess.html#Evaluating-code][evaluating code]] section in ESS manual. (tip: See the documentation string of these
-  commands with for example =C-h k C-c C-c=)
+  To send chunks of code from your script use =C-c C-c=, =C-M-x=, =C-RET= etc. To load
+  the whole file: =C-c C-l=. See [[http://ess.r-project.org/Manual/ess.html#Evaluating-code][evaluating code]] section in ESS manual. (tip:
+  look up the documentation string of these commands with for example =C-h k C-c
+  C-c=)
 
 ** Help
-   To access documentation use =C-c C-d C-d=. To access apropos: =C-c C-d C-a=. To
-   search julia website: =C-c C-d C-w=. To see all help commands defined in
-   ess-doc-map: =C-c C-d C-h=. See [[http://ess.r-project.org/Manual/ess.html#Help][Help]] section in ESS documentation.
+   To access documentation for any help topic or object use =C-c C-d C-d=. To call
+   apropos: =C-c C-d C-a=. To look up for a topic in julia standard library
+   reference: =C-c C-d C-r=. To look up a topic in the julia manual: =C-c C-d m=. To
+   search julia website: =C-c C-d C-w=.
+
+   To see all help commands defined in ess-doc-map: =C-c C-d C-h=. See [[http://ess.r-project.org/Manual/ess.html#Help][Help]]
+   section in ESS documentation.
 
    [[img/help.png]]
 
