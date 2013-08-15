@@ -16,7 +16,6 @@
     git pull
   #+END_EXAMPLE
 
-
   Optionally compile:
 
   #+BEGIN_EXAMPLE
@@ -30,16 +29,15 @@
   (setq inferior-julia-program-name "/path/to/julia/julia-release-basic")
   #+END_EXAMPLE
 
-
 * Usage
 
 ** Start
-  To start julia type =M-x julia RET=.
+  To start julia type =M-x julia RET=. You can start multiple julia processes if
+  you so desire.
 
-  To autostart or switch form script to julia process buffer use =C-c C-z=. To
-  switch from process to the most recent script buffer also use =C-c C-z=.
-
-  To associate a buffer with a different julia process press =C-c C-s=.
+  To autostart or switch form script to julia subprocess use =C-c C-z=. To switch
+  from process buffer to the most recent script buffer also use =C-c C-z=.  To
+  associate a buffer with a different julia process press =C-c C-s=.
 
 ** Evaluation
   To send chunks of code from your script use =C-c C-c=, =C-M-x=, =C-RET= etc. See
@@ -47,10 +45,9 @@
   commands with for example =C-h k C-c C-c=)
 
 ** Help
-   To access documentation use =C-c C-d C-d= (you need to have curl installed). To
-   access apropos: =C-c C-d C-a=. To search julia website: =C-c C-d C-w=. To see all
-   help commands define on ess-doc-map: =C-c C-d C-h=. See [[http://ess.r-project.org/Manual/ess.html#Help][Help]] section in ESS
-   documentation.
+   To access documentation use =C-c C-d C-d=. To access apropos: =C-c C-d C-a=. To
+   search julia website: =C-c C-d C-w=. To see all help commands defined in
+   ess-doc-map: =C-c C-d C-h=. See [[http://ess.r-project.org/Manual/ess.html#Help][Help]] section in ESS documentation.
 
    [[img/help.png]]
 
@@ -62,7 +59,8 @@
    Use usual emacs commands for error navigation =C-x `= and =M-g n=, =M-g p=
 
    [[img/file_location.png]]
-   Julia nicely reports the location of its own source files. In order to make
+   
+   Julia conveniently reports the location of its own source files. In order to make
    ESS to understand these links, add the julia's source folders to =ess-tracebug-search-path=:
 
    #+BEGIN_EXAMPLE
@@ -91,7 +89,7 @@
 
    See also this [[http://www.emacswiki.org/emacs/ESSAuto-complete][page]].
 
-** eldoc
+** Eldoc
 
    Eldoc is emacs way to non intrusively display information on current
    object. ESS-julia recognizes current function and displays all the arguments
@@ -99,7 +97,8 @@
 
    [[img/eldoc.png]]
    
-** See also
+
+* See also
    ESS [[http://ess.r-project.org/refcard.pdf][ref-card]] might be also useful, though it covers quite some functionality
    for R and S which is not yet implemented for julia-mode as yet.
 
