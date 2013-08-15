@@ -1,7 +1,7 @@
 * Overview
-  ESS support for [[http://julialang.org][julia]] language includes font-lock, indentation,  sending code
-  to sub-process, interactive documentation and imenu have already been
-  implemented.
+  ESS support for [[http://julialang.org][julia]] language, among other things, includes font-lock,
+  indentation, sending code to sub-process, interactive documentation, imenu,
+  completion and eldoc.
 
 * Installation
 
