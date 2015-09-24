@@ -16,7 +16,7 @@
     git pull
   #+END_EXAMPLE
 
-  Optionally compile:
+You will probably need to compile ESS, to ensure that julia-mode.el (the official editing mode from the Julia project) is downloaded.  You can skip this step if you have julia-mode.el on your path already (e.g. from MELPA).
 
   #+BEGIN_EXAMPLE
   make all
@@ -41,7 +41,7 @@
 
 ** Evaluation
   To send chunks of code from your script use =C-c C-c=, =C-M-x=, =C-RET= etc. To load
-  the whole file: =C-c C-l=. See [[http://ess.r-project.org/Manual/ess.html#Evaluating-code][evaluating code]] section in ESS manual. (tip:
+  a whole file: =C-c C-l=. See [[http://ess.r-project.org/Manual/ess.html#Evaluating-code][evaluating code]] section in ESS manual. (tip:
   look up the documentation string of these commands with for example =C-h k C-c
   C-c=)
 
